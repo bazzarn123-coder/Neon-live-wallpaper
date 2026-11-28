@@ -38,8 +38,7 @@ class CustomWallpaperService : WallpaperService() {
         private var touchY = -999f
         private var isTouching = false
 
-        private data class Ripple(var x: Float, var y: Float, var radius: Float, var alpha: Int)
-        private data class Particle(var x: Float, var y: Float, var vx: Float, var vy: Float, var size: Float, val isPrimary: Boolean)
+        
 
         private val ripples = mutableListOf<Ripple>()
         private val particles = mutableListOf<Particle>()
@@ -226,3 +225,5 @@ class CustomWallpaperService : WallpaperService() {
         }
     }
 }
+        private data class Ripple(var x: Float, var y: Float, var radius: Float, var alpha: Int)
+        private data class Particle(var x: Float, var y: Float, var vx: Float, var vy: Float, var size: Float, val isPrimary: Boolean)
